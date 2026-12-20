@@ -1,5 +1,7 @@
 ## Linux Kernel Modules for Process Information
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 This repository contains Linux kernel modules designed to provide custom system calls for retrieving information about running processes.
 
 ### Project Overview
